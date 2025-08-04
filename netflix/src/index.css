@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    background-color: black;
+}
+
+.hr_Line{
+    @apply bg-[#d32f3a] h-2.5
+}
